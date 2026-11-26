@@ -1,0 +1,50 @@
+# Catppuccin Mocha theme for Yazi
+
+[mgr]
+cwd = { fg = "#94e2d5" }
+
+# Hovered item
+hovered = { fg = "#1e1e2e", bg = "#89b4fa", bold = true }
+preview_hovered = { underline = true }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#585b70" }
+
+# Mode indicator
+mode_normal = { fg = "#1e1e2e", bg = "#89b4fa", bold = true }
+mode_select = { fg = "#1e1e2e", bg = "#a6e3a1", bold = true }
+mode_unset  = { fg = "#1e1e2e", bg = "#f38ba8", bold = true }
+
+# Progress
+progress_label  = { bold = true }
+progress_normal = { fg = "#89b4fa", bg = "#313244" }
+progress_error  = { fg = "#f38ba8", bg = "#313244" }
+
+# Status line
+permissions_t = { fg = "#a6e3a1" }
+permissions_r = { fg = "#f9e2af" }
+permissions_w = { fg = "#f38ba8" }
+permissions_x = { fg = "#cba6f7" }
+permissions_s = { fg = "#585b70" }
+
+[filetype]
+rules = [
+    # Media
+    { mime = "image/*", fg = "#fab387" },
+    { mime = "video/*", fg = "#f9e2af" },
+    { mime = "audio/*", fg = "#f9e2af" },
+
+    # Archives
+    { mime = "application/zip", fg = "#f5c2e7" },
+    { mime = "application/x-tar", fg = "#f5c2e7" },
+    { mime = "application/x-bzip2", fg = "#f5c2e7" },
+    { mime = "application/x-7z-compressed", fg = "#f5c2e7" },
+    { mime = "application/x-rar", fg = "#f5c2e7" },
+
+    # Documents
+    { mime = "application/pdf", fg = "#f38ba8" },
+
+    # Directories
+    { is = "dir", fg = "#89b4fa", bold = true }
+]

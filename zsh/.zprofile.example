@@ -1,0 +1,13 @@
+# Example ~/.zprofile (untracked, machine-local)
+# Copy to ~/.zprofile and customize for local PATH additions.
+
+# Ensure ~/.local/bin is in PATH
+case ":$PATH:" in
+  *":$HOME/.local/bin:"*) ;;
+  *) export PATH="$HOME/.local/bin:$PATH" ;;
+esac
+
+# Optional: Docker Desktop CLI tools
+if [[ -d "$HOME/.docker/bin" ]]; then
+  export PATH="$PATH:$HOME/.docker/bin"
+fi

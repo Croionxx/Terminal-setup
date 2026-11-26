@@ -1,0 +1,31 @@
+# Theme & Colors (Catppuccin Mocha)
+theme = Catppuccin Mocha
+bold-is-bright = false
+
+# Typography
+font-family = "JetBrainsMono NFM"
+font-size = 14
+font-thicken = true
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+cursor-opacity = 0.9
+
+# Window & Glass Aesthetics (macOS)
+background-opacity = 0.92
+background-blur = 20
+window-padding-x = 14
+window-padding-y = 12
+window-padding-balance = true
+macos-titlebar-style = transparent
+unfocused-split-opacity = 0.80
+split-divider-color = #45475a
+
+# Behavior & macOS Ergonomics
+shell-integration = detect
+shell-integration-features = no-cursor,sudo,title
+macos-option-as-alt = true
+mouse-hide-while-typing = true
+confirm-close-surface = true
+scrollback-limit = 10000000

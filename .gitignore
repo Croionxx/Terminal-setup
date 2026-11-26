@@ -1,0 +1,27 @@
+# macOS & editor noise
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# Backups & local runtime state
+*.bak
+backups/
+term-state/
+last_pokemon.txt
+.startup_lock
+
+# Secrets & local-only overrides (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.zshrc.local
+.zprofile
+.gitconfig
+.zsh_history
+.zcompdump*
+.zsh_sessions/
