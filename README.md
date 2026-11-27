@@ -2,6 +2,8 @@
 
 A fast, reproducible, Catppuccin Mocha–themed terminal environment for **macOS + Ghostty**, built for both **aesthetics** and **daily CLI performance**.
 
+![macOS + Ghostty Terminal Preview](assets/preview.jpg)
+
 ## What's Included
 
 ### Aesthetics
